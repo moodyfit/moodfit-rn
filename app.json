@@ -1,16 +1,18 @@
 {
   "expo": {
-    "name": "moodfit-rn",
+    "name": "무드핏",
     "slug": "moodfit-rn",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "moodfitrn",
-    "userInterfaceStyle": "automatic",
+    "scheme": "com.moodfit.app",
+    "userInterfaceStyle": "light",
     "ios": {
+      "bundleIdentifier": "com.moodfit.app",
       "icon": "./assets/expo.icon"
     },
     "android": {
+      "package": "com.moodfit.app",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
