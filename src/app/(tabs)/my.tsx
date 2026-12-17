@@ -1,9 +1,9 @@
 import { StyleSheet, Text, View } from 'react-native';
 
-export default function Index() {
+export default function My() {
   return (
     <View style={styles.container}>
-      <Text>무드핏</Text>
+      <Text>마이</Text>
     </View>
   );
 }
