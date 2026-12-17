@@ -14,7 +14,14 @@ function tabIcon(name: IconName) {
 
 export default function TabsLayout() {
   return (
-    <Tabs screenOptions={{ headerShown: false }}>
+    <Tabs
+      screenOptions={{
+        headerShown: false,
+        tabBarActiveTintColor: '#1A1A1A',
+        tabBarInactiveTintColor: '#8A8A86',
+        tabBarStyle: { backgroundColor: '#FAFAF8' },
+      }}
+    >
       <Tabs.Screen
         name="index"
         options={{

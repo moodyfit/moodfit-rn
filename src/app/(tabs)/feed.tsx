@@ -1,13 +1,9 @@
-import { StyleSheet, Text, View } from 'react-native';
+import { Text, View } from 'react-native';
 
 export default function Feed() {
   return (
-    <View style={styles.container}>
-      <Text>피드</Text>
+    <View className="flex-1 items-center justify-center bg-paper">
+      <Text className="text-ink">피드</Text>
     </View>
   );
 }
-
-const styles = StyleSheet.create({
-  container: { flex: 1, alignItems: 'center', justifyContent: 'center' },
-});
