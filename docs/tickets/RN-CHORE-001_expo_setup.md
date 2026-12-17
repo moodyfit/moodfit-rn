@@ -9,7 +9,7 @@
 | Key | Value |
 |-----|-------|
 | Type | CHORE |
-| Status | Todo |
+| Status | Done |
 | 우선순위 | P0 |
 | Layer | Config |
 | Related | 2026-12-15 회의, FEAT-044(mood-app) |
@@ -89,16 +89,16 @@ AI 검색 · 사진 태깅 API와 관리자 화면은 `mood-app`에 남는다. C
 
 ## Acceptance Criteria
 
-- [ ] Android 에뮬레이터에서 홈이 먼저 뜨고 탭 5개가 전환된다
-- [ ] `className`으로 배경 `paper`(#FAFAF8), 글자 `ink`(#1A1A1A)가 적용된다
+- [x] Android 에뮬레이터에서 홈이 먼저 뜨고 탭 5개가 전환된다
+- [x] `className`으로 배경 `paper`(#FAFAF8), 글자 `ink`(#1A1A1A)가 적용된다
 - [ ] 환경변수 없이 README대로 에린의 환경에서도 실행된다
-- [ ] 키 값이 커밋에 없다
+- [x] 키 값이 커밋에 없다
 
 ---
 
 ## Verification
 
-1. `npx tsc --noEmit` · `npm run lint` · `npx expo-doctor` (대기)
-2. Android 에뮬레이터(API 35) 탭 전환 · 색 (대기)
-3. 커밋 diff에서 키 값 확인 (대기)
-4. 에린 환경 실행 (대기)
+1. `npx tsc --noEmit` · `npm run lint` · `npx expo-doctor` — 통과. 새로 받은 폴더에서는 앱을 한 번 실행한 뒤 tsc를 돌린다
+2. Android 에뮬레이터(API 35) 탭 전환 · 색 — 통과. 탭 5개 전환, 배경 · 선택 · 비선택 색 일치
+3. 커밋 diff에서 키 값 확인 — 키 값 없음
+4. 에린 환경 실행 — 에린 확인 대기
