@@ -8,7 +8,7 @@ type IconProps = { color: ColorValue; size: number };
 
 function tabIcon(name: IconName) {
   return function TabIcon({ color, size }: IconProps) {
-    return <Ionicons name={name} color={color} size={size} />;
+    return <Ionicons name={name} color={color as string} size={size} />;
   };
 }
 

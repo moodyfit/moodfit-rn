@@ -2,7 +2,7 @@
 
 무드핏 앱 (React Native · Expo)
 
-Expo SDK 57 · expo-router · NativeWind 4(Tailwind 3) · TypeScript
+Expo SDK 58 · expo-router · NativeWind 4(Tailwind 3) · TypeScript
 
 ## 준비
 
@@ -26,9 +26,16 @@ npm ci
 
 ### Android 폰
 
-1. [expo.dev/go](https://expo.dev/go)에서 SDK 57용 Expo Go를 설치합니다. Play 스토어의 최신 버전은 맞지 않을 수 있습니다
+1. Play 스토어에서 Expo Go를 설치합니다
 2. 폰과 컴퓨터를 같은 와이파이에 연결합니다
 3. `npm start`를 실행하고, Expo Go로 터미널의 QR 코드를 찍습니다
+
+### 아이폰
+
+1. App Store에서 Expo Go를 설치합니다
+2. Expo 계정으로 Expo Go에 로그인하고, 컴퓨터에서도 `npx expo login`으로 같은 계정에 로그인합니다
+3. 폰과 컴퓨터를 같은 와이파이에 연결합니다
+4. `npm start`를 실행하고, 아이폰 카메라로 터미널의 QR 코드를 찍습니다
 
 홈 화면과 하단 탭 5개가 뜨면 됩니다. 챗봇은 아이콘만 보이고, 화면에는 아직 제목만 있습니다.
 
