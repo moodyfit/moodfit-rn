@@ -63,16 +63,16 @@ AI 검색 · 사진 태깅 API와 관리자 화면은 `mood-app`에 남는다. C
 - Supabase 연결 · `lib` 복사 — RN-CHORE-002
 - 폰트 — RN-FEAT-001
 - 챗봇 기능 — 후속 티켓(에린). 출시 때까지 완성되지 않으면 탭에서 숨긴다
-- iOS 실행 — Xcode 설치 후
+- iOS 시뮬레이터 — Xcode 설치 후
 - 스토어 빌드 설정 — 출시 준비 때
 
 ---
 
 ## 결정
 
-- Expo SDK 57을 쓴다. `sairo-rn`에서 같은 구성(expo-router · NativeWind)이 동작했다
+- Expo SDK 58을 쓴다. App Store의 Expo Go가 SDK 58만 지원한다. `sairo-rn`(SDK 57)과 같은 구성(expo-router · NativeWind 4.2.7)이 58에서도 동작했다
 - NativeWind 4.2.7 + Tailwind 3.4. `mood-app`도 Tailwind 3이라 토큰을 옮기기 쉽다
-- Android를 먼저 확인하고 출시한다. 아이폰용 Expo Go는 SDK 58만 지원해 iOS를 시작할 때 버전을 맞춘다
+- Android를 먼저 출시한다. 아이폰은 Expo Go로 화면을 확인한다
 - 1단계는 Expo Go로 실행한다. 별도 네이티브 빌드가 필요한 패키지는 넣지 않는다
 - 앱 식별자와 `scheme`은 Capacitor 앱과 같게 둔다. FEAT-044의 복귀 주소 `com.moodfit.app://login-callback`을 이어 쓴다. Expo Go에서는 이 주소를 확인할 수 없어 로그인 티켓에서 검증한다
 
@@ -102,3 +102,4 @@ AI 검색 · 사진 태깅 API와 관리자 화면은 `mood-app`에 남는다. C
 2. Android 에뮬레이터(API 35) 탭 전환 · 색 — 통과. 탭 5개 전환, 배경 · 선택 · 비선택 색 일치
 3. 커밋 diff에서 키 값 확인 — 키 값 없음
 4. 에린 환경 실행 — 에린 확인 대기
+5. 아이폰 Expo Go 탭 표시 — 통과
